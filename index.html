@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Online Learning Platform</h1>
+
+  <!-- Login -->
+  <div class="box">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Video -->
+  <div class="box">
+    <h2>Video Lesson</h2>
+    <video controls width="300">
+      <source src="sample.mp4" type="video/mp4">
+    </video>
+    <button onclick="updateProgress()">Mark as Completed</button>
+  </div>
+
+  <!-- Progress -->
+  <div class="box">
+    <h2>Your Progress</h2>
+    <p id="progress">0%</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
